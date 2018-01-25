@@ -21,4 +21,16 @@
 * **void setCanbenull(boolean canbenull)**
 <br>Set if this non terminal can have an empty production
 
+* **void addFirst(Terminal term)**
+<br>Add a Terminal in first of this non terminal
+
+* **void addFirst(LinkedList<Terminal> firsts)**
+<br>Add a List of Terminal in first of this non terminal
+
+* **void addFollow(Terminal term)**
+<br>Add a Terminal in follow of this non terminal
+
+* **void addFollow(LinkedList<Terminal> follows)**
+<br>Add a List of Terminal in follow of this non terminal
+
 ### Debug:
