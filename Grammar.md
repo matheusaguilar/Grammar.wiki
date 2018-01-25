@@ -1,4 +1,3 @@
-# Grammar
 ### Constructor:
 
 * **Grammar(String grammar)** _throws_ InputMismatchException
