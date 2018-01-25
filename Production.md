@@ -13,10 +13,11 @@
 * **NonTerminal getNonterminal()**
 <br>Returns the non terminal of this production
 
+* **void setNonTerminal(NonTerminal nterm)**
+<br>Set the non terminal of this production
+
 * **LinkedList<Symbol> getSymbols()**
 <br>Returns the symbols of this production
 
-* **void setNonTerminal(NonTerminal nterm)**
-<br>Set the non terminal of this production
 
 ### Debug:
