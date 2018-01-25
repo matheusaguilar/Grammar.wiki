@@ -1,4 +1,4 @@
-# Grammar
+# Production
 ### Constructor:
 
 * **Production(String line)** _throws_ InputMismatchException
