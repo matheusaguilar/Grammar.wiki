@@ -1,6 +1,6 @@
 ### Extends:
 
-* Symbol
+* <a href="https://github.com/matheusaguilar/Grammar/wiki/Symbol">Symbol</a>
 
 ### Constructor:
 
