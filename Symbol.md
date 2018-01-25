@@ -1,4 +1,3 @@
-# Production
 ### Constructor:
 
 * **Symbol(String symbol)**
